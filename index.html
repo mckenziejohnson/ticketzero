@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Zero | The Business Assistant</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=SF+Pro+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Grain/Noise Overlay for Texture -->
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="Ticket Zero Blue.png" alt="Ticket Zero Logo" class="nav-logo-img">
+                <span class="logo-text">Ticket Zero</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#about">About Zero</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary btn-sm" style="text-decoration: none;">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Meet Zero</div>
+            <h1 class="hero-title">
+                Less inbox.<br>
+                <span class="text-gradient">More business.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Your inbox was never meant to be a to-do list.<br>
+                Zero reads between the lines, surfacing the leads worth chasing, resolving what can be resolved, and knowing the difference. Work happens. You just don't have to be there for all of it.
+            </p>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn btn-primary btn-lg magnetic" style="text-decoration: none;">Hire Zero</a>
+                <a href="#features" class="btn btn-secondary btn-lg magnetic" style="text-decoration: none;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive/Visual element moved below Hero -->
+    <section class="hero-visual-section">
+        <div class="glass-card main-interface hero-visual" id="hero-visual">
+            <div class="interface-header">
+                <div class="dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="interface-title">Zero Intelligence</div>
+            </div>
+            <div class="interface-body">
+                <div class="chat-bubble received">
+                    Hey Zero, can you follow up with yesterday's leads?
+                </div>
+                <div class="chat-bubble sent typing">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section: Overview -->
+    <section class="section features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Your business, entirely autonomous.</h2>
+                <p class="section-subtitle">Zero doesn't just respond, it thinks, acts, and organizes.</p>
+            </div>
+            
+            <div class="grid features-grid">
+                <!-- Feature 1: The Receptionist (Tidio repackaged) -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="message-square"></i></div>
+                    <h3>The Omnipresent Receptionist</h3>
+                    <p>Provide instant, intelligent responses to every customer inquiry 24/7. Zero understands context and resolves issues before they become tickets.</p>
+                </div>
+                <!-- Feature 2: The Lead Gen (Instantly repackaged) -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="target"></i></div>
+                    <h3>The Relentless Hunter</h3>
+                    <p>Scale your outreach flawlessly. Zero identifies, engages, and warms up prospects while you sleep, delivering highly qualified leads straight to your calendar.</p>
+                </div>
+                <!-- Feature 3: The Assistant (Gemini/Google Workspace repackaged) -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="brain-circuit"></i></div>
+                    <h3>The Omniscient Brain</h3>
+                    <p>Connected directly to your documents, spreadsheets, and emails. Zero analyzes your entire business context to draft replies and pull data instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section (About) -->
+    <section class="section philosophy dark-section" id="about">
+        <div class="section-container">
+            <div class="philosophy-content">
+                <p class="philosophy-text neutral">Most software adds to your inbox.</p>
+                <p class="philosophy-text drama">Zero <span class="accent-text">eliminates it.</span></p>
+                <a href="#contact" class="btn btn-primary btn-lg mt-8 magnetic invert" style="display:inline-block; text-decoration:none;">See How It Works</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Final CTA Section -->
+    <section class="section pricing" id="pricing">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">A single upgrade for your entire business.</h2>
+                <p class="section-subtitle">Stop paying for ten tools. Hire one Zero.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Setup Card -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Zero Setup</h3>
+                        <div class="price contact">Contact Us</div>
+                        <p>Complete custom integration into your existing systems.</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i data-lucide="check"></i> System Architecture & Strategy</li>
+                            <li><i data-lucide="check"></i> Instantly & Tidio Setup</li>
+                            <li><i data-lucide="check"></i> Gemini / Google Workspace Binding</li>
+                            <li><i data-lucide="check"></i> Lead Generation Workflows</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary btn-lg w-full magnetic mt-auto">Get a Quote</a>
+                </div>
+
+                <!-- Retainer Card -->
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Zero Retainer</h3>
+                        <div class="price">$1,000<span class="period">/mo</span></div>
+                        <p>Ongoing maintenance, optimization, and unlimited assistance.</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i data-lucide="check"></i> 24/7 Omnipresent Receptionist</li>
+                            <li><i data-lucide="check"></i> Relentless Lead Generation</li>
+                            <li><i data-lucide="check"></i> Full Document & Workspace Context</li>
+                            <li><i data-lucide="check"></i> Dedicated Support & Tuning</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-lg w-full magnetic mt-auto">Hire Zero Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about Zero.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What exactly is Zero?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Zero is an autonomous business assistant powered by advanced AI and connected directly to your existing workspace. It serves as your omnipresent receptionist, relentless lead generator, and intelligent data analyst, effectively reducing human bottleneck operations.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does the setup take?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Our custom setup typically takes between 3 to 7 days, depending on the complexity of your existing systems and the volume of documents we need to ingest into Zero's knowledge base.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can Zero access my internal documents?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yes. Whether you choose the setup or the retainer, Zero is securely bound to your Google Workspace and internal databases to answer complex customer inquiries and draft highly contextual emails. The ongoing retainer ensures we handle all the maintenance, optimization, and constant tuning of that underlying system so you never have to stress about it.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need to cancel my other software subscriptions?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Zero consolidates the necessity for multiple standalone support, chatbot, and outreach tools. Once fully integrated, many of our clients choose to cancel their redundant, expensive legacy SaaS subscriptions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Liquid Glass Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="liquid-bg">
+            <div class="liquid-blob blob-1"></div>
+            <div class="liquid-blob blob-2"></div>
+        </div>
+        <div class="section-container relative z-10">
+            <div class="contact-glass-card">
+                <div class="contact-header">
+                    <h2>Reach Inbox Zero</h2>
+                    <p>Ready to deploy your ultimate business assistant? Let's talk.</p>
+                </div>
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" class="glass-input" placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="glass-input" placeholder="john@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="glass-input" rows="4" placeholder="How can Zero help your business?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-full magnetic mt-4">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="Ticket Zero Blue.png" alt="Ticket Zero Logo" class="footer-logo-img">
+                    <span class="logo-text">Ticket Zero</span>
+                </div>
+                <p>Reduce your inbox down to zero tickets.</p>
+                <p style="margin-top: 1rem;"><a href="mailto:hello@ticketzero.io" style="color: var(--accent); text-decoration: none;">hello@ticketzero.io</a></p>
+            </div>
+            <div class="status-indicator">
+                <span class="pulse-dot"></span> System Operational
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
